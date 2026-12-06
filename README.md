@@ -2,9 +2,7 @@
 
 **Статус проверки:** [Integrity Verified / SHA-256 Passed](https://github.com) · **DOI программного кода:** [10.5281/zenodo.24894477](https://doi.org)
 
-
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24894477.svg)
-(https://doi.org/10.5281/zenodo.24894477)](https://github.com/nkryukovskaya/contour-m4-verifier/actions/workflows/verify-integrity.yml)
+Открытый инструмент документальной сверки к M4-WP-2026-01. Эталон неизменяем; проверяются байты и структура, а не достоверность выводов или даты внешнего депонирования. Шесть индексов: L-001, L-002, L-003-A, L-003-B, L-004, C-001. Все исходные статусы `pending_event`.
 
 Бейдж динамический: зелёный статус появится только после успешного запуска, не заявляется заранее.
 
