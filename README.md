@@ -1,6 +1,7 @@
 # Контур М4 | Верификатор
 
 [![Integrity Verified / SHA-256 Passed](https://github.com/nkryukovskaya/contour-m4-verifier/actions/workflows/verify-integrity.yml/badge.svg)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24894477.svg)](https://doi.org/10.5281/zenodo.24894477)](https://github.com/nkryukovskaya/contour-m4-verifier/actions/workflows/verify-integrity.yml)
 
 Бейдж динамический: зелёный статус появится только после успешного запуска, не заявляется заранее.
@@ -18,7 +19,7 @@
 | РЦИС.РФ | 0030-415-521 |
 | АО «НРИС» | 858-756-891 |
 | Concept DOI репозитория | [10.5281/zenodo.24894477](https://doi.org/10.5281/zenodo.24894477) |
-| SWHID (Software Heritage) | Не присвоен / не подтверждён |
+| SWHID (Software Heritage) | [`swh:1:rev:b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9`](https://softwareheritage.org/browse/revision/b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9/) |
 | Сайт | [https://kryukovskaya.ru](https://kryukovskaya.ru) |
 | Репозиторий | [https://github.com/nkryukovskaya/contour-m4-verifier](https://github.com/nkryukovskaya/contour-m4-verifier) |
 | Контакт | info@kryukovskaya.ru |
