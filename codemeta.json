@@ -1,0 +1,42 @@
+{
+  "@context": [
+    "https://w3id.org/codemeta/3.0",
+    {
+      "m4": "https://kryukovskaya.ru/m4/vocab#"
+    }
+  ],
+  "@type": "SoftwareSourceCode",
+  "name": "Контур М4: верификатор документальной сверки",
+  "description": "Открытая проверка хэшей и структуры; Concept DOI и SWHID заполняются только после регистрации. CC BY 4.0 применяется только к исследовательским меморандумам с соответствующей отметкой и явно перечисленным публичным реестрам данного репозитория (trigger-registry.json, post-disclosure-audit.json, provenance.jsonl). Закрытое ядро, знак NK, оформление портала, код сайта, скрипт, схема и другие технические файлы не предоставляются по CC BY 4.0. Для запуска верификатора действует отдельное разрешение в LICENSE.",
+  "codeRepository": "https://github.com/nkryukovskaya/contour-m4-verifier",
+  "url": "https://kryukovskaya.ru",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-8633-2648",
+      "givenName": "Nadezhda",
+      "familyName": "Kryukovskaya",
+      "name": "Надежда Крюковская",
+      "email": "info@kryukovskaya.ru"
+    }
+  ],
+  "license": "https://github.com/nkryukovskaya/contour-m4-verifier/blob/main/LICENSE",
+  "programmingLanguage": "Python 3",
+  "runtimePlatform": "Python 3",
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "identifier": [
+      "10.5281/zenodo.24765383",
+      "SSRN Abstract ID 7789780"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.24765383",
+    "sameAs": "https://ssrn.com/abstract=7789780",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "m4:depositIdentifiers": [
+    "РЦИС.РФ № 0030-415-521",
+    "АО «НРИС» № 858-756-891"
+  ],
+  "m4:conceptDoi": null,
+  "m4:swhid": null
+}

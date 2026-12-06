@@ -1,0 +1,253 @@
+{
+  "schemaVersion": "1.1",
+  "title": "Двухконтурная сверка: до раскрытия / по факту",
+  "memorandumId": "M4-WP-2026-01",
+  "baselineDigest": "c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9",
+  "baselineVersion": "0.4.1-draft",
+  "baselineReference": {
+    "file": "trigger-registry.json",
+    "baselineDigest": "c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9",
+    "sealedDate": "2026-12-05"
+  },
+  "ruleRu": "Исходные условия, критерии и окна разрешения неизменны. windowStart обозначает начало мониторинга, windowFrom — начало исходного окна разрешения. insufficient_data только после окончания включительной даты windowEnd. not_triggered соответствует condition_not_met. Хэш и дата по сведениям автора не удостоверяют внешний момент депонирования.",
+  "snapshotTimestamp": "2026-12-06T10:00:00Z",
+  "auditPhase": "pre_disclosure_standby",
+  "entries": [
+    {
+      "expectedOutcome": null,
+      "id": "L-001",
+      "entryType": "control_event",
+      "conditionRu": "Материалы к внеочередному ВОСА (заочное голосование, последний день приёма бюллетеней 29.12.2026) раскрывают стороны и предмет каждой сделки, по которой на собрании запрошено согласие.",
+      "sources": [
+        {
+          "label": "Сообщение эмитента № 3830252 от 27.11.2026 (основное ВОСА)",
+          "url": "https://samolet.e-disclosure.ru/portal/event.aspx?EventId=bluU5gmD-AEime8N5GMHZvg-B-B",
+          "documentId": "3830252"
+        },
+        {
+          "label": "Сообщение эмитента № 3830255 от 27.11.2026 (повторное ВОСА)",
+          "url": "https://samolet.e-disclosure.ru/portal/event.aspx?EventId=P5SCEE44Tke0g271njnfiA-B-B",
+          "documentId": "3830255"
+        },
+        {
+          "label": "Материалы к собранию, раскрытие эмитента или ознакомление по месту, указанному в сообщениях",
+          "url": null,
+          "documentId": null
+        }
+      ],
+      "windowFrom": "2026-12-07",
+      "windowTo": "2026-12-29",
+      "resolutionCriteria": {
+        "confirmed": "Материалы или раскрытие эмитента содержат стороны и предмет по каждой сделке, по которой запрошено согласие.",
+        "refuted": "По одной или нескольким сделкам повестки стороны или предмет в материалах не указаны.",
+        "insufficient_data": "Полный комплект материалов недоступен автору и в открытом раскрытии отсутствует."
+      },
+      "category": "documentary_verification",
+      "windowStart": "2026-12-07",
+      "windowEnd": "2026-12-29",
+      "monitoringFrom": "2026-12-07",
+      "baselineDigest": "c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9",
+      "contextRu": "Сопутствующая сверка параметров крупных сделок и обеспечительного периметра; размер обеспечения не равен признанному долгу.",
+      "status": "pending_event",
+      "verifiedAt": null,
+      "primarySource": null,
+      "outcomeNotes": null
+    },
+    {
+      "expectedOutcome": null,
+      "id": "L-002",
+      "entryType": "control_event",
+      "conditionRu": "Среди сделок, по которым на ВОСА запрошено согласие, есть сделка, по которой у ПАО «ГК Самолёт» возникает самостоятельное обязательство в качестве основного должника или содолжника, отдельно от обеспечительного обязательства поручителя.",
+      "normRef": "п. 1 ст. 363 ГК РФ",
+      "sources": [
+        {
+          "label": "Сообщение эмитента № 3830252 от 27.11.2026 (основное ВОСА)",
+          "url": "https://samolet.e-disclosure.ru/portal/event.aspx?EventId=bluU5gmD-AEime8N5GMHZvg-B-B",
+          "documentId": "3830252"
+        },
+        {
+          "label": "Сообщение эмитента № 3830255 от 27.11.2026 (повторное ВОСА)",
+          "url": "https://samolet.e-disclosure.ru/portal/event.aspx?EventId=P5SCEE44Tke0g271njnfiA-B-B",
+          "documentId": "3830255"
+        },
+        {
+          "label": "Материалы к собранию, раскрытие эмитента или ознакомление по месту, указанному в сообщениях",
+          "url": null,
+          "documentId": null
+        }
+      ],
+      "windowFrom": "2026-12-07",
+      "windowTo": "2026-12-29",
+      "resolutionCriteria": {
+        "confirmed": "В раскрытых материалах ПАО прямо названо должником или содолжником по обязательству, а не только поручителем.",
+        "refuted": "Раскрытые материалы показывают, что ПАО выступает только поручителем или иным обеспечительным лицом, либо таких сделок в повестке нет.",
+        "insufficient_data": "Текст сделки не раскрыт или формулировка не позволяет определить роль ПАО."
+      },
+      "category": "documentary_verification",
+      "windowStart": "2026-12-07",
+      "windowEnd": "2026-12-29",
+      "monitoringFrom": "2026-12-07",
+      "baselineDigest": "c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9",
+      "contextRu": "Сопутствующий расчёт: ориентир СЧА 11,33 млрд руб. (11 325 937 000 руб., строка 1300 при отсутствии корректировок по Приказу № 84н), цена 326,92 руб., лимит 10% по п. 5 ст. 76 ФЗ-208 на дату решения. Это не критерий разрешения L-002.",
+      "status": "pending_event",
+      "verifiedAt": null,
+      "primarySource": null,
+      "outcomeNotes": null
+    },
+    {
+      "expectedOutcome": null,
+      "id": "L-003-A",
+      "entryType": "control_event",
+      "conditionRu": "К 25.01.2027 (дата выплаты, указанная в меморандуме M4-WP-2026-01) в реестре эмиссионных ценных бумаг Банка России или в раскрытии эмитента отражено назначение представителя владельцев облигаций выпуска БО-П13 (RU000A107RZ0).",
+      "sources": [
+        {
+          "label": "Реестр эмиссионных ценных бумаг Банка России, выпуск БО-П13",
+          "url": null,
+          "documentId": "RU000A107RZ0"
+        },
+        {
+          "label": "Раскрытие эмитента на e-disclosure.ru",
+          "url": "https://samolet.e-disclosure.ru/",
+          "documentId": null
+        }
+      ],
+      "windowFrom": "2026-12-07",
+      "windowTo": "2027-01-25",
+      "resolutionCriteria": {
+        "confirmed": "Сведения о назначенном представителе владельцев облигаций выпуска появились в реестре Банка России или в раскрытии эмитента не позднее windowTo.",
+        "refuted": "К windowTo сведения о назначении представителя владельцев облигаций выпуска в этих источниках отсутствуют.",
+        "insufficient_data": "Источники недоступны для проверки на дату windowTo."
+      },
+      "category": "documentary_verification",
+      "windowStart": "2026-12-04",
+      "windowEnd": "2027-01-25",
+      "monitoringFrom": "2026-12-04",
+      "baselineDigest": "c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9",
+      "contextRu": "Сопутствующее наблюдение с 04.12.2026; БО-П13, RU000A107RZ0. Совокупный номинал двух выпусков 26,51 млрд руб.; пустые графы ПВО не доказывают отсутствие назначения.",
+      "status": "pending_event",
+      "verifiedAt": null,
+      "primarySource": null,
+      "outcomeNotes": null
+    },
+    {
+      "expectedOutcome": null,
+      "id": "L-003-B",
+      "entryType": "control_event",
+      "conditionRu": "К 12.02.2027 (дата приобретения по оферте, указанная в меморандуме M4-WP-2026-01) в реестре эмиссионных ценных бумаг Банка России или в раскрытии эмитента отражено назначение представителя владельцев облигаций выпуска БО-П11 (RU000A104JQ3).",
+      "sources": [
+        {
+          "label": "Реестр эмиссионных ценных бумаг Банка России, выпуск БО-П11",
+          "url": null,
+          "documentId": "RU000A104JQ3"
+        },
+        {
+          "label": "Раскрытие эмитента на e-disclosure.ru",
+          "url": "https://samolet.e-disclosure.ru/",
+          "documentId": null
+        }
+      ],
+      "windowFrom": "2026-12-07",
+      "windowTo": "2027-02-12",
+      "resolutionCriteria": {
+        "confirmed": "Сведения о назначенном представителе владельцев облигаций выпуска появились в реестре Банка России или в раскрытии эмитента не позднее windowTo.",
+        "refuted": "К windowTo сведения о назначении представителя владельцев облигаций выпуска в этих источниках отсутствуют.",
+        "insufficient_data": "Источники недоступны для проверки на дату windowTo."
+      },
+      "category": "documentary_verification",
+      "windowStart": "2026-12-04",
+      "windowEnd": "2027-02-12",
+      "monitoringFrom": "2026-12-04",
+      "baselineDigest": "c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9",
+      "contextRu": "Сопутствующее наблюдение с 04.12.2026; БО-П11, RU000A104JQ3; ковенанты проверяются отдельно по документам, объём оферты зависит от заявок.",
+      "status": "pending_event",
+      "verifiedAt": null,
+      "primarySource": null,
+      "outcomeNotes": null
+    },
+    {
+      "expectedOutcome": null,
+      "id": "L-004",
+      "entryType": "control_event",
+      "conditionRu": "До 31.12.2026 на официальном интернет-портале правовой информации опубликован федеральный закон, предусматривающий перенос даты вступления в силу ст. 31.1 Закона о банкротстве на 01.01.2027 (законопроект № 5261-9).",
+      "sources": [
+        {
+          "label": "СОЗД ГАС «Законотворчество», законопроект № 5261-9",
+          "url": "https://sozd.duma.gov.ru/bill/5261-9",
+          "documentId": "5261-9"
+        },
+        {
+          "label": "Официальный интернет-портал правовой информации",
+          "url": "http://publication.pravo.gov.ru/",
+          "documentId": null
+        }
+      ],
+      "windowFrom": "2026-12-04",
+      "windowTo": "2026-12-31",
+      "resolutionCriteria": {
+        "confirmed": "Закон официально опубликован не позднее windowTo и устанавливает дату вступления в силу ст. 31.1, равную 01.01.2027. Дата подписания фиксируется отдельно в outcomeNotes.",
+        "partially_confirmed": "Закон подписан, но официально не опубликован к windowTo.",
+        "refuted": "К windowTo закон не подписан и не опубликован либо опубликованный закон устанавливает иную дату вступления в силу ст. 31.1.",
+        "insufficient_data": "Источники недоступны для проверки на дату windowTo."
+      },
+      "category": "documentary_verification",
+      "windowStart": "2026-12-04",
+      "windowEnd": "2026-12-31",
+      "monitoringFrom": "2026-12-04",
+      "baselineDigest": "c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9",
+      "contextRu": "Сопутствующая сверка ликвидности: строка 1250 РСБУ на 30.09.2026, 72,41 млн руб. (72 405 000 руб.); внутригрупповые потоки требуют документов. Не критерий L-004.",
+      "status": "pending_event",
+      "verifiedAt": null,
+      "primarySource": null,
+      "outcomeNotes": null
+    },
+    {
+      "expectedOutcome": null,
+      "id": "C-001",
+      "entryType": "conditional_regularity",
+      "conditionRu": "Если общая сумма требований акционеров о выкупе акций ПАО «ГК Самолёт» по цене, указанной эмитентом, превысит 10% стоимости чистых активов ПАО на дату принятия решения собрания, то по п. 5 ст. 76 ФЗ № 208-ФЗ общая сумма выкупа ограничивается этим пределом, а акции выкупаются пропорционально заявленным требованиям.",
+      "normRef": "п. 5 ст. 76 ФЗ № 208-ФЗ «Об акционерных обществах»",
+      "applicability": "Норма применяется, если решения собрания влекут право требовать выкупа акций, требования предъявлены в срок по п. 3.2 ст. 76 и общество не уведомило регистратора об отказе от выкупа по п. 8 ст. 76.",
+      "methodNote": "Предел определяется по чистым активам, рассчитанным по Порядку, утверждённому Приказом Минфина № 84н, на дату принятия решения собрания. Балансовый капитал по строке 1300 с чистыми активами автоматически не отождествляется.",
+      "sources": [
+        {
+          "label": "Ст. 76 ФЗ № 208-ФЗ «Об акционерных обществах» (КонсультантПлюс)",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_8743/be6f50663ce49b77221ca7e2928d8dd8d6fc0e53/",
+          "documentId": "ст. 76"
+        },
+        {
+          "label": "Сообщение эмитента № 3830252 от 27.11.2026 (основное ВОСА)",
+          "url": "https://samolet.e-disclosure.ru/portal/event.aspx?EventId=bluU5gmD-AEime8N5GMHZvg-B-B",
+          "documentId": "3830252"
+        },
+        {
+          "label": "Сообщение эмитента № 3830255 от 27.11.2026 (повторное ВОСА)",
+          "url": "https://samolet.e-disclosure.ru/portal/event.aspx?EventId=P5SCEE44Tke0g271njnfiA-B-B",
+          "documentId": "3830255"
+        },
+        {
+          "label": "Бухгалтерская отчётность ПАО «ГК Самолёт» по РСБУ, раскрытие эмитента",
+          "url": null,
+          "documentId": null
+        }
+      ],
+      "windowFrom": "2026-12-29",
+      "windowTo": "2027-03-31",
+      "windowBasis": "Расчётное окно автора: окончание срока требований (12.02.2027 или 15.02.2027), плюс 30 дней по п. 4 ст. 76 и время на раскрытие итогов. Это не юридический срок.",
+      "resolutionCriteria": {
+        "confirmed": "Эмитент раскрыл итоги выкупа, и они согласуются с нормой: при превышении предела выкуп пропорционален, при непревышении выкуплено всё заявленное; расчётная база указана или восстановима по раскрытой отчётности.",
+        "condition_not_met": "Право требовать выкупа не возникло либо общество уведомило регистратора об отказе от выкупа по п. 8 ст. 76.",
+        "insufficient_data": "К windowTo итоги выкупа или расчётная база не раскрыты."
+      },
+      "category": "conditional_normative_pattern",
+      "windowStart": "2026-12-29",
+      "windowEnd": "2027-03-31",
+      "monitoringFrom": "2026-12-29",
+      "baselineDigest": "c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9",
+      "contextRu": "Сопутствующий сравнительный анализ МСФО (IFRS) 18, ст. 76 ФЗ-208 и будущей ст. 31.1 ФЗ-127; не новое условие C-001. Окно авторское, не законный срок.",
+      "status": "pending_event",
+      "verifiedAt": null,
+      "primarySource": null,
+      "outcomeNotes": null
+    }
+  ]
+}

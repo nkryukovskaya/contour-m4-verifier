@@ -1,0 +1,36 @@
+{
+  "title": "Контур М4: верификатор документальной сверки",
+  "description": "Открытый программный верификатор, дополняющий препринт M4-WP-2026-01. Не присваивает DOI препринта программному релизу. CC BY 4.0 применяется только к исследовательским меморандумам с соответствующей отметкой и явно перечисленным публичным реестрам данного репозитория (trigger-registry.json, post-disclosure-audit.json, provenance.jsonl). Закрытое ядро, знак NK, оформление портала, код сайта, скрипт, схема и другие технические файлы не предоставляются по CC BY 4.0. Для запуска верификатора действует отдельное разрешение в LICENSE. Публичный доступ к комплекту не означает единой открытой лицензии. Условия: https://github.com/nkryukovskaya/contour-m4-verifier/blob/main/LICENSE. Атрибуция: Надежда Крюковская (Nadezhda Kryukovskaya), https://kryukovskaya.ru, ORCID 0009-0006-8633-2648, M4-WP-2026-01, DOI: 10.5281/zenodo.24765383.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-closed",
+  "creators": [
+    {
+      "name": "Kryukovskaya, Nadezhda",
+      "orcid": "0009-0006-8633-2648"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24765383",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://kryukovskaya.ru/#m4-wp-2026-01",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://ssrn.com/abstract=7789780",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "keywords": [
+    "Контур М4",
+    "верификация",
+    "SHA-256",
+    "финансово-правовая реконструкция"
+  ]
+}

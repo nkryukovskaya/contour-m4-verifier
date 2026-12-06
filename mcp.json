@@ -1,0 +1,67 @@
+{
+  "name": "contour-m4-verifier",
+  "description": "Декларативный паспорт ресурсов для интеграции MCP. Не сервер JSON-RPC и не готовая конфигурация MCP-клиента. Инструмент выполняется локальным доверенным адаптером после согласия пользователя.",
+  "repository": "https://github.com/nkryukovskaya/contour-m4-verifier",
+  "resources": [
+    {
+      "uri": "https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/trigger-registry.json",
+      "name": "trigger-registry.json",
+      "description": "Открытый ресурс сверки: trigger-registry.json",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/post-disclosure-audit.json",
+      "name": "post-disclosure-audit.json",
+      "description": "Открытый ресурс сверки: post-disclosure-audit.json",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/provenance.jsonl",
+      "name": "provenance.jsonl",
+      "description": "Открытый ресурс сверки: provenance.jsonl",
+      "mimeType": "text/plain"
+    },
+    {
+      "uri": "https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/schema.json",
+      "name": "schema.json",
+      "description": "Открытый ресурс сверки: schema.json",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/taxonomy.ttl",
+      "name": "taxonomy.ttl",
+      "description": "Открытый ресурс сверки: taxonomy.ttl",
+      "mimeType": "text/plain"
+    },
+    {
+      "uri": "https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/knowledge-graph.jsonld",
+      "name": "knowledge-graph.jsonld",
+      "description": "Открытый ресурс сверки: knowledge-graph.jsonld",
+      "mimeType": "text/plain"
+    },
+    {
+      "uri": "https://kryukovskaya.ru/llms-full.txt",
+      "name": "Полный паспорт сайта",
+      "description": "Внешний ресурс"
+    }
+  ],
+  "tools": [
+    {
+      "name": "verify_m4",
+      "description": "Локальная проверка целостности; сеть и запись файлов не используются.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "localExecution": {
+        "command": "python3",
+        "args": [
+          "verify_m4.py"
+        ],
+        "cwd": "корень репозитория",
+        "requiresExplicitConsent": true
+      }
+    }
+  ]
+}

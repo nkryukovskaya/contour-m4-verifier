@@ -1,0 +1,25 @@
+# Контур М4: документальная верификация
+
+> Открытый репозиторий сопоставляет исходные условия с последующими документами. Не инвестиционная рекомендация и не утверждение о результатах проверки.
+
+## Идентификаторы
+- Сайт: https://kryukovskaya.ru
+- Репозиторий: https://github.com/nkryukovskaya/contour-m4-verifier
+- Автор: Надежда Крюковская (Nadezhda Kryukovskaya); ORCID: https://orcid.org/0009-0006-8633-2648
+- Препринт M4-WP-2026-01: https://doi.org/10.5281/zenodo.24765383; SSRN Abstract ID 7789780: https://ssrn.com/abstract=7789780
+- Свидетельства по сведениям автора: РЦИС.РФ № 0030-415-521; АО «НРИС» № 858-756-891.
+- Контакт: info@kryukovskaya.ru
+- Полный паспорт: https://kryukovskaya.ru/llms-full.txt
+- Карточка агента: https://kryukovskaya.ru/.well-known/agent-card.json
+- Календарь: webcal://kryukovskaya.ru/m4-cutoffs.ics
+
+## Ресурсы ядра
+- [trigger-registry.json](https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/trigger-registry.json): исходный эталон.
+- [post-disclosure-audit.json](https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/post-disclosure-audit.json): артефакт сверки.
+- [provenance.jsonl](https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/provenance.jsonl): артефакт сверки.
+- [schema.json](https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/schema.json): артефакт сверки.
+- [taxonomy.ttl](https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/taxonomy.ttl): артефакт сверки.
+- [knowledge-graph.jsonld](https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/knowledge-graph.jsonld): артефакт сверки.
+
+SHA-256 эталона trigger-registry.json: c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9.
+Цитировать автора, идентификатор выпуска, DOI препринта и конкретную версию/коммит. Указанные DOI и SSRN относятся к препринту, не к программному репозиторию. Доступность внешних узлов и депонирование не удостоверены этой сборкой. Исходные условия определяет оригинальный JSON. Не выставлять insufficient_data до завершения окна. Хэш не является доказательством времени. CC BY 4.0 применяется только к исследовательским меморандумам с соответствующей отметкой и явно перечисленным публичным реестрам данного репозитория (trigger-registry.json, post-disclosure-audit.json, provenance.jsonl). Закрытое ядро, знак NK, оформление портала, код сайта, скрипт, схема и другие технические файлы не предоставляются по CC BY 4.0. Для запуска верификатора действует отдельное разрешение в LICENSE. Атрибуция: Надежда Крюковская (Nadezhda Kryukovskaya), https://kryukovskaya.ru, ORCID 0009-0006-8633-2648, M4-WP-2026-01, DOI: 10.5281/zenodo.24765383.

@@ -1,0 +1,164 @@
+openapi: 3.1.0
+info:
+  title: 'Контур М4: чтение открытых реестров'
+  version: 1.0.0
+  description: Описание статических ресурсов. Доступность проверяется после размещения;
+    нет удалённого запуска Python.
+  contact:
+    name: Надежда Крюковская
+    email: info@kryukovskaya.ru
+    url: https://kryukovskaya.ru
+servers:
+- url: https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main
+  description: Сырые файлы ветки main репозитория
+externalDocs:
+  description: 'Календарь контрольных дат: webcal://kryukovskaya.ru/m4-cutoffs.ics'
+  url: https://kryukovskaya.ru/m4-cutoffs.ics
+x-webcal: webcal://kryukovskaya.ru/m4-cutoffs.ics
+paths:
+  /trigger-registry.json:
+    get:
+      summary: Чтение trigger-registry.json
+      operationId: read_trigger_registry_json
+      responses:
+        '200':
+          description: Байты опубликованного файла
+          content:
+            application/json:
+              schema:
+                type: object
+        '404':
+          description: Файл пока недоступен
+  /post-disclosure-audit.json:
+    get:
+      summary: Чтение post-disclosure-audit.json
+      operationId: read_post_disclosure_audit_json
+      responses:
+        '200':
+          description: Байты опубликованного файла
+          content:
+            application/json:
+              schema:
+                type: object
+        '404':
+          description: Файл пока недоступен
+  /provenance.jsonl:
+    get:
+      summary: Чтение provenance.jsonl
+      operationId: read_provenance_jsonl
+      responses:
+        '200':
+          description: Байты опубликованного файла
+          content:
+            application/x-ndjson:
+              schema:
+                type: string
+        '404':
+          description: Файл пока недоступен
+  /schema.json:
+    get:
+      summary: Чтение schema.json
+      operationId: read_schema_json
+      responses:
+        '200':
+          description: Байты опубликованного файла
+          content:
+            application/json:
+              schema:
+                type: object
+        '404':
+          description: Файл пока недоступен
+  /taxonomy.ttl:
+    get:
+      summary: Чтение taxonomy.ttl
+      operationId: read_taxonomy_ttl
+      responses:
+        '200':
+          description: Байты опубликованного файла
+          content:
+            text/turtle:
+              schema:
+                type: string
+        '404':
+          description: Файл пока недоступен
+  /knowledge-graph.jsonld:
+    get:
+      summary: Чтение knowledge-graph.jsonld
+      operationId: read_knowledge_graph_jsonld
+      responses:
+        '200':
+          description: Байты опубликованного файла
+          content:
+            application/ld+json:
+              schema:
+                type: object
+        '404':
+          description: Файл пока недоступен
+  /CHECKSUMS.sha256:
+    get:
+      summary: Чтение CHECKSUMS.sha256
+      operationId: read_CHECKSUMS_sha256
+      responses:
+        '200':
+          description: Байты опубликованного файла
+          content:
+            text/plain:
+              schema:
+                type: string
+        '404':
+          description: Файл пока недоступен
+  /llms-full.txt:
+    servers:
+    - url: https://kryukovskaya.ru
+    get:
+      summary: Чтение ресурса сайта llms-full.txt
+      operationId: site_llms_full_txt
+      responses:
+        '200':
+          description: Опубликованный ресурс
+        '404':
+          description: Ресурс недоступен
+  /.well-known/agent-card.json:
+    servers:
+    - url: https://kryukovskaya.ru
+    get:
+      summary: Чтение ресурса сайта .well-known/agent-card.json
+      operationId: site__well_known_agent_card_json
+      responses:
+        '200':
+          description: Опубликованный ресурс
+        '404':
+          description: Ресурс недоступен
+  /m4/trigger-registry.json:
+    servers:
+    - url: https://kryukovskaya.ru
+    get:
+      summary: Чтение ресурса сайта m4/trigger-registry.json
+      operationId: site_m4_trigger_registry_json
+      responses:
+        '200':
+          description: Опубликованный ресурс
+        '404':
+          description: Ресурс недоступен
+  /m4/calendar.ics:
+    servers:
+    - url: https://kryukovskaya.ru
+    get:
+      summary: Чтение ресурса сайта m4/calendar.ics
+      operationId: site_m4_calendar_ics
+      responses:
+        '200':
+          description: Опубликованный ресурс
+        '404':
+          description: Ресурс недоступен
+  /m4-cutoffs.ics:
+    servers:
+    - url: https://kryukovskaya.ru
+    get:
+      summary: Чтение ресурса сайта m4-cutoffs.ics
+      operationId: site_m4_cutoffs_ics
+      responses:
+        '200':
+          description: Опубликованный ресурс
+        '404':
+          description: Ресурс недоступен

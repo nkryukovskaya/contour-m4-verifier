@@ -1,0 +1,38 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix m4: <https://kryukovskaya.ru/m4/taxonomy#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+m4:scheme a skos:ConceptScheme ;
+    skos:prefLabel "Контур М4: прикладная таксономия"@ru ;
+    dct:creator <https://orcid.org/0009-0006-8633-2648> ;
+    dct:source <https://doi.org/10.5281/zenodo.24765383> .
+
+m4:three-code-gap a skos:Concept ;
+    skos:inScheme m4:scheme ;
+    skos:topConceptOf m4:scheme ;
+    skos:prefLabel "Разрыв синхронизации трёх кодексов"@ru, "Three-Code Synchronization Gap"@en ;
+    skos:definition "Рассогласование консолидированной отчётности, капитала отдельного лица и сроков реструктуризации."@ru, "Mismatch between consolidated reporting, entity capital and restructuring clocks."@en .
+
+m4:rsr a skos:Concept ;
+    skos:inScheme m4:scheme ;
+    skos:topConceptOf m4:scheme ;
+    skos:prefLabel "Обратная рекурсия платёжеспособности (M4-RSR)"@ru, "Reverse Solvency Recursion (M4-RSR)"@en ;
+    skos:definition "Условная обратная связь признанных потерь, капитала, финансирования и ликвидности."@ru, "Conditional feedback between recognised losses, capital, funding and liquidity."@en .
+
+m4:dual-perimeter a skos:Concept ;
+    skos:inScheme m4:scheme ;
+    skos:topConceptOf m4:scheme ;
+    skos:prefLabel "Асимметрия двойного периметра"@ru, "Dual-Perimeter Asymmetry"@en ;
+    skos:definition "Возможное расхождение проектного обеспечения и учитываемых требований к головному обществу."@ru, "Potential divergence of project security and eligible parent claims."@en .
+
+m4:m4-gap a skos:Concept ;
+    skos:inScheme m4:scheme ;
+    skos:topConceptOf m4:scheme ;
+    skos:prefLabel "Доинспекционный информационный разрыв (M4-Gap)"@ru, "Pre-Inspection Information Gap (M4-Gap)"@en ;
+    skos:definition "Отраслевое применение: рассогласование момента фиксации прав и доступа к документам."@ru, "Sectoral application: mismatch between entitlement cutoff and document access."@en .
+
+m4:stay-oracle a skos:Concept ;
+    skos:inScheme m4:scheme ;
+    skos:topConceptOf m4:scheme ;
+    skos:prefLabel "Двойной шлюз платёжеспособности (Stay-Oracle)"@ru, "Dual Solvency Gate (Stay-Oracle)"@en ;
+    skos:definition "Авторское предложение согласовать контроль свободной ликвидности и правовых ограничений исполнения."@ru, "Proposed coordination of unrestricted liquidity checks and legal execution restrictions."@en .

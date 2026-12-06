@@ -1,0 +1,148 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "@language": "ru"
+  },
+  "@graph": [
+    {
+      "@id": "https://kryukovskaya.ru/#person",
+      "@type": "Person",
+      "name": "Надежда Крюковская",
+      "alternateName": "Nadezhda Kryukovskaya",
+      "sameAs": "https://orcid.org/0009-0006-8633-2648",
+      "url": "https://kryukovskaya.ru",
+      "email": "info@kryukovskaya.ru",
+      "identifier": [
+        "РЦИС.РФ № 0030-415-521",
+        "АО «НРИС» № 858-756-891"
+      ]
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#methodology",
+      "@type": "CreativeWork",
+      "name": "Контур М4",
+      "description": "Авторская методология. Одиннадцать публичных нормативных узлов I-XI не тождественны 15 контурам материнской редакции. Закрытое ядро, знак NK и оформление портала исключены из CC BY 4.0.",
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "hasPart": [
+        {
+          "@id": "https://kryukovskaya.ru/#m4-node-I",
+          "@type": "CreativeWork",
+          "name": "Нормативный узел I"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/#m4-node-II",
+          "@type": "CreativeWork",
+          "name": "Нормативный узел II"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/#m4-node-III",
+          "@type": "CreativeWork",
+          "name": "Нормативный узел III"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/#m4-node-IV",
+          "@type": "CreativeWork",
+          "name": "Нормативный узел IV"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/#m4-node-V",
+          "@type": "CreativeWork",
+          "name": "Нормативный узел V"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/#m4-node-VI",
+          "@type": "CreativeWork",
+          "name": "Нормативный узел VI"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/#m4-node-VII",
+          "@type": "CreativeWork",
+          "name": "Нормативный узел VII"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/#m4-node-VIII",
+          "@type": "CreativeWork",
+          "name": "Нормативный узел VIII"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/#m4-node-IX",
+          "@type": "CreativeWork",
+          "name": "Нормативный узел IX"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/#m4-node-X",
+          "@type": "CreativeWork",
+          "name": "Нормативный узел X"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/#m4-node-XI",
+          "@type": "CreativeWork",
+          "name": "Нормативный узел XI"
+        }
+      ]
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#article",
+      "@type": "ScholarlyArticle",
+      "name": "M4-WP-2026-01: ПАО ГК «Самолет» перед правилами 2027 года",
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "identifier": [
+        "10.5281/zenodo.24765383",
+        "SSRN Abstract ID 7789780",
+        "M4-WP-2026-01"
+      ],
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24765383",
+        "https://ssrn.com/abstract=7789780"
+      ],
+      "url": "https://kryukovskaya.ru/#m4-wp-2026-01",
+      "inLanguage": [
+        "ru",
+        "en"
+      ],
+      "about": {
+        "@id": "https://kryukovskaya.ru/#methodology"
+      },
+      "description": "Препринт; внешняя доступность идентификаторов не проверена. CC BY 4.0 только на текст и расчётные таблицы отмеченного выпуска.",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#dataset",
+      "@type": "Dataset",
+      "name": "Протокол документальной сверки",
+      "creator": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isBasedOn": {
+        "@id": "https://kryukovskaya.ru/#article"
+      },
+      "identifier": "sha256:c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9",
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://raw.githubusercontent.com/nkryukovskaya/contour-m4-verifier/main/trigger-registry.json",
+        "encodingFormat": "application/json"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "description": "Лицензия относится к явно указанным публичным реестрам данного выпуска, не к методологии или порталу."
+    },
+    {
+      "@id": "https://github.com/nkryukovskaya/contour-m4-verifier",
+      "@type": "SoftwareSourceCode",
+      "name": "Контур М4: верификатор документальной сверки",
+      "codeRepository": "https://github.com/nkryukovskaya/contour-m4-verifier",
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isBasedOn": {
+        "@id": "https://kryukovskaya.ru/#article"
+      },
+      "license": "https://github.com/nkryukovskaya/contour-m4-verifier/blob/main/LICENSE",
+      "programmingLanguage": "Python 3",
+      "description": "CC BY 4.0 применяется только к исследовательским меморандумам с соответствующей отметкой и явно перечисленным публичным реестрам данного репозитория (trigger-registry.json, post-disclosure-audit.json, provenance.jsonl). Закрытое ядро, знак NK, оформление портала, код сайта, скрипт, схема и другие технические файлы не предоставляются по CC BY 4.0. Для запуска верификатора действует отдельное разрешение в LICENSE."
+    }
+  ]
+}

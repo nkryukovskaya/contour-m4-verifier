@@ -1,0 +1,42 @@
+name: Integrity Verified / SHA-256 Passed
+on:
+  push:
+  release:
+    types: [published]
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Получение исходников
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Два замка целостности
+        run: python3 verify_m4.py
+      - name: Аттестация шести файлов ядра
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-checksums: CHECKSUMS.sha256
+      - name: Создание запросов OpenTimestamps для релиза
+        if: github.event_name == 'release'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/ots-env"
+          "$RUNNER_TEMP/ots-env/bin/python" -m pip install opentimestamps-client
+          "$RUNNER_TEMP/ots-env/bin/ots" stamp CHECKSUMS.sha256 trigger-registry.json post-disclosure-audit.json provenance.jsonl schema.json taxonomy.ttl knowledge-graph.jsonld
+      - name: Сохранение штампов в артефактах запуска
+        if: github.event_name == 'release'
+        uses: actions/upload-artifact@v4
+        with:
+          name: opentimestamps-proofs
+          path: '*.ots'
+          if-no-files-found: error
+      - name: Прикрепление штампов к релизу
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload --repo "$GITHUB_REPOSITORY" -- "$RELEASE_TAG" *.ots
