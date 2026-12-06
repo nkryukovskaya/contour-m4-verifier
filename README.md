@@ -16,7 +16,7 @@
 | SSRN | [7789780](https://ssrn.com/abstract=7789780) |
 | РЦИС.РФ | 0030-415-521 |
 | АО «НРИС» | 858-756-891 |
-| Concept DOI репозитория | Не присвоен / не подтверждён |
+| Concept DOI репозитория | [10.5281/zenodo.24894477](https://doi.org) |
 | SWHID (Software Heritage) | Не присвоен / не подтверждён |
 | Сайт | [https://kryukovskaya.ru](https://kryukovskaya.ru) |
 | Репозиторий | [https://github.com/nkryukovskaya/contour-m4-verifier](https://github.com/nkryukovskaya/contour-m4-verifier) |
