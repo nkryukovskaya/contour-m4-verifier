@@ -2,6 +2,7 @@
 
 [![Integrity Verified / SHA-256 Passed](https://github.com)](https://github.com) [![DOI](https://zenodo.org)](https://doi.org)
 
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24894477.svg)](https://doi.org/10.5281/zenodo.24894477)](https://github.com/nkryukovskaya/contour-m4-verifier/actions/workflows/verify-integrity.yml)
 
 Бейдж динамический: зелёный статус появится только после успешного запуска, не заявляется заранее.
