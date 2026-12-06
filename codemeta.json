@@ -38,5 +38,15 @@
     "АО «НРИС» № 858-756-891"
   ],
   "m4:conceptDoi": null,
-  "m4:swhid": null
+  "m4:swhid": null,
+  "identifier": [
+    "https://doi.org/10.5281/zenodo.24894477",
+    "swh:1:rev:b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9"
+  ],
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24894477",
+    "https://softwareheritage.org/browse/revision/b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9/",
+    "https://orcid.org/0009-0006-8633-2648",
+    "https://kryukovskaya.ru"
+  ]
 }

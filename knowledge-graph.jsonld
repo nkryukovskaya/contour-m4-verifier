@@ -9,7 +9,11 @@
       "@type": "Person",
       "name": "Надежда Крюковская",
       "alternateName": "Nadezhda Kryukovskaya",
-      "sameAs": "https://orcid.org/0009-0006-8633-2648",
+      "sameAs": [
+        "https://orcid.org/0009-0006-8633-2648",
+        "https://doi.org/10.5281/zenodo.24894477",
+        "https://softwareheritage.org/browse/revision/b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9/"
+      ],
       "url": "https://kryukovskaya.ru",
       "email": "info@kryukovskaya.ru",
       "identifier": [
@@ -97,7 +101,9 @@
       ],
       "sameAs": [
         "https://doi.org/10.5281/zenodo.24765383",
-        "https://ssrn.com/abstract=7789780"
+        "https://ssrn.com/abstract=7789780",
+        "https://doi.org/10.5281/zenodo.24894477",
+        "https://softwareheritage.org/browse/revision/b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9/"
       ],
       "url": "https://kryukovskaya.ru/#m4-wp-2026-01",
       "inLanguage": [
@@ -127,7 +133,11 @@
         "encodingFormat": "application/json"
       },
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "Лицензия относится к явно указанным публичным реестрам данного выпуска, не к методологии или порталу."
+      "description": "Лицензия относится к явно указанным публичным реестрам данного выпуска, не к методологии или порталу.",
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24894477",
+        "https://softwareheritage.org/browse/revision/b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9/"
+      ]
     },
     {
       "@id": "https://github.com/nkryukovskaya/contour-m4-verifier",
@@ -142,7 +152,11 @@
       },
       "license": "https://github.com/nkryukovskaya/contour-m4-verifier/blob/main/LICENSE",
       "programmingLanguage": "Python 3",
-      "description": "CC BY 4.0 применяется только к исследовательским меморандумам с соответствующей отметкой и явно перечисленным публичным реестрам данного репозитория (trigger-registry.json, post-disclosure-audit.json, provenance.jsonl). Закрытое ядро, знак NK, оформление портала, код сайта, скрипт, схема и другие технические файлы не предоставляются по CC BY 4.0. Для запуска верификатора действует отдельное разрешение в LICENSE."
+      "description": "CC BY 4.0 применяется только к исследовательским меморандумам с соответствующей отметкой и явно перечисленным публичным реестрам данного репозитория (trigger-registry.json, post-disclosure-audit.json, provenance.jsonl). Закрытое ядро, знак NK, оформление портала, код сайта, скрипт, схема и другие технические файлы не предоставляются по CC BY 4.0. Для запуска верификатора действует отдельное разрешение в LICENSE.",
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24894477",
+        "https://softwareheritage.org/browse/revision/b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9/"
+      ]
     }
   ]
 }

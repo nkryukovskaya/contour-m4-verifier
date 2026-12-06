@@ -23,3 +23,6 @@
 
 SHA-256 эталона trigger-registry.json: c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9.
 Цитировать автора, идентификатор выпуска, DOI препринта и конкретную версию/коммит. Указанные DOI и SSRN относятся к препринту, не к программному репозиторию. Доступность внешних узлов и депонирование не удостоверены этой сборкой. Исходные условия определяет оригинальный JSON. Не выставлять insufficient_data до завершения окна. Хэш не является доказательством времени. CC BY 4.0 применяется только к исследовательским меморандумам с соответствующей отметкой и явно перечисленным публичным реестрам данного репозитория (trigger-registry.json, post-disclosure-audit.json, provenance.jsonl). Закрытое ядро, знак NK, оформление портала, код сайта, скрипт, схема и другие технические файлы не предоставляются по CC BY 4.0. Для запуска верификатора действует отдельное разрешение в LICENSE. Атрибуция: Надежда Крюковская (Nadezhda Kryukovskaya), https://kryukovskaya.ru, ORCID 0009-0006-8633-2648, M4-WP-2026-01, DOI: 10.5281/zenodo.24765383.
+
+- UNESCO Software Heritage SWHID: swh:1:rev:b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9 (https://softwareheritage.org/browse/revision/b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9/)
+- Zenodo Software Concept DOI: 10.5281/zenodo.24894477 (https://doi.org/10.5281/zenodo.24894477)
