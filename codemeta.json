@@ -6,18 +6,27 @@
     }
   ],
   "@type": "SoftwareSourceCode",
+  "@id": "https://kryukovskaya.ru/#verifier",
   "name": "Контур М4: верификатор документальной сверки",
-  "description": "Открытая проверка хэшей и структуры; Concept DOI и SWHID заполняются только после регистрации. CC BY 4.0 применяется только к исследовательским меморандумам с соответствующей отметкой и явно перечисленным публичным реестрам данного репозитория (trigger-registry.json, post-disclosure-audit.json, provenance.jsonl). Закрытое ядро, знак NK, оформление портала, код сайта, скрипт, схема и другие технические файлы не предоставляются по CC BY 4.0. Для запуска верификатора действует отдельное разрешение в LICENSE.",
+  "alternateName": "Contour M4 Verifier",
+  "description": "Открытая проверка хэшей и структуры; не удостоверяет истинность фактов или внешнюю дату. CC BY 4.0 применяется только к исследовательским меморандумам с соответствующей отметкой и явно перечисленным публичным реестрам данного репозитория (trigger-registry.json, post-disclosure-audit.json, provenance.jsonl). Закрытое ядро, знак NK, оформление портала, код сайта, скрипт, схема и другие технические файлы не предоставляются по CC BY 4.0. Для запуска верификатора действует отдельное разрешение в LICENSE.",
   "codeRepository": "https://github.com/nkryukovskaya/contour-m4-verifier",
-  "url": "https://kryukovskaya.ru",
+  "url": "https://kryukovskaya.ru/m4/verifier/",
   "author": [
     {
       "@type": "Person",
-      "@id": "https://orcid.org/0009-0006-8633-2648",
+      "@id": "https://kryukovskaya.ru/#person",
       "givenName": "Nadezhda",
       "familyName": "Kryukovskaya",
       "name": "Надежда Крюковская",
-      "email": "info@kryukovskaya.ru"
+      "alternateName": "Nadezhda Kryukovskaya",
+      "email": "info@kryukovskaya.ru",
+      "url": "https://kryukovskaya.ru/",
+      "sameAs": [
+        "https://orcid.org/0009-0006-8633-2648",
+        "https://openalex.org/A5166746591",
+        "https://github.com/nkryukovskaya"
+      ]
     }
   ],
   "license": "https://github.com/nkryukovskaya/contour-m4-verifier/blob/main/LICENSE",
@@ -25,6 +34,7 @@
   "runtimePlatform": "Python 3",
   "referencePublication": {
     "@type": "ScholarlyArticle",
+    "@id": "https://kryukovskaya.ru/#article",
     "identifier": [
       "10.5281/zenodo.24765383",
       "SSRN Abstract ID 7789780"
@@ -33,20 +43,37 @@
     "sameAs": "https://ssrn.com/abstract=7789780",
     "license": "https://creativecommons.org/licenses/by/4.0/"
   },
+  "citation": {
+    "@id": "https://kryukovskaya.ru/#article"
+  },
   "m4:depositIdentifiers": [
     "РЦИС.РФ № 0030-415-521",
     "АО «НРИС» № 858-756-891"
   ],
-  "m4:conceptDoi": null,
-  "m4:swhid": null,
-  "identifier": [
-    "https://doi.org/10.5281/zenodo.24894477",
-    "swh:1:rev:b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9"
-  ],
+  "m4:conceptDoi": "10.5281/zenodo.24894477",
+  "identifier": "https://doi.org/10.5281/zenodo.24894477",
   "sameAs": [
-    "https://doi.org/10.5281/zenodo.24894477",
-    "https://softwareheritage.org/browse/revision/b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9/",
-    "https://orcid.org/0009-0006-8633-2648",
-    "https://kryukovskaya.ru"
-  ]
+    "https://doi.org/10.5281/zenodo.24894477"
+  ],
+  "hasPart": {
+    "@type": "SoftwareSourceCode",
+    "@id": "https://kryukovskaya.ru/#software-revision",
+    "name": "Архивная ревизия верификатора",
+    "identifier": "swh:1:rev:b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9",
+    "url": "https://archive.softwareheritage.org/swh:1:rev:b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9/",
+    "description": "SWHID относится к конкретной архивной ревизии, а не к текущему состоянию ветки main.",
+    "isPartOf": {
+      "@id": "https://kryukovskaya.ru/#verifier"
+    }
+  },
+  "workExample": {
+    "@type": "SoftwareSourceCode",
+    "@id": "https://kryukovskaya.ru/#verifier-24894478",
+    "name": "Contour M4 Verifier — archived release",
+    "identifier": "10.5281/zenodo.24894478",
+    "url": "https://doi.org/10.5281/zenodo.24894478",
+    "exampleOfWork": {
+      "@id": "https://kryukovskaya.ru/#verifier"
+    }
+  }
 }
