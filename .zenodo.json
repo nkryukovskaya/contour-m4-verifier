@@ -1,6 +1,7 @@
+
 {
   "title": "Контур М4: верификатор документальной сверки",
-  "description": "Открытый программный верификатор, дополняющий препринт M4-WP-2026-01. Не присваивает DOI препринта программному релизу. CC BY 4.0 применяется только к исследовательским меморандумам с соответствующей отметкой и явно перечисленным публичным реестрам данного репозитория (trigger-registry.json, post-disclosure-audit.json, provenance.jsonl). Закрытое ядро, знак NK, оформление портала, код сайта, скрипт, схема и другие технические файлы не предоставляются по CC BY 4.0. Для запуска верификатора действует отдельное разрешение в LICENSE. Публичный доступ к комплекту не означает единой открытой лицензии. Условия: https://github.com/nkryukovskaya/contour-m4-verifier/blob/main/LICENSE. Атрибуция: Надежда Крюковская (Nadezhda Kryukovskaya), https://kryukovskaya.ru, ORCID 0009-0006-8633-2648, M4-WP-2026-01, DOI: 10.5281/zenodo.24765383.",
+  "description": "Публичный программный верификатор документальной целостности и структуры Контура М4 (Contour M4). Автор: Надежда Крюковская (Nadezhda Kryukovskaya), ORCID 0009-0006-8633-2648. Дополняет исследование M4-WP-2026-01. DOI исследования 10.5281/zenodo.24765383 не является DOI программного релиза. Верификатор проверяет хэши и структуру, но не удостоверяет истинность фактов или внешнюю дату. CC BY 4.0 применяется только к исследовательским меморандумам с соответствующей отметкой и явно перечисленным публичным реестрам (trigger-registry.json, post-disclosure-audit.json, provenance.jsonl). Закрытое ядро, фирменные знаки, оформление портала, код сайта, скрипты, схемы и другие технические файлы не предоставляются по CC BY 4.0. Для запуска верификатора действует отдельное разрешение LICENSE: https://github.com/nkryukovskaya/contour-m4-verifier/blob/main/LICENSE. Публичный доступ не означает единой открытой лицензии. Canonical portal: https://kryukovskaya.ru. Documentation: https://kryukovskaya.ru/m4/verifier/.",
   "upload_type": "software",
   "access_right": "open",
   "license": "other-closed",
@@ -17,20 +18,53 @@
       "scheme": "doi"
     },
     {
-      "identifier": "https://kryukovskaya.ru/#m4-wp-2026-01",
+      "identifier": "https://ssrn.com/abstract=7789780",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
     {
-      "identifier": "https://ssrn.com/abstract=7789780",
-      "relation": "isSupplementTo",
+      "identifier": "https://kryukovskaya.ru/m4/verifier/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://kryukovskaya.ru/m4/method/",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://kryukovskaya.ru/m4/passports/",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://kryukovskaya.ru/knowledge-graph.jsonld",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://kryukovskaya.ru/m4/terms/account-009/",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://kryukovskaya.ru/m4/terms/sanation/",
+      "relation": "references",
       "scheme": "url"
     }
   ],
   "keywords": [
     "Контур М4",
-    "верификация",
+    "Contour M4",
+    "Nadezhda Kryukovskaya",
+    "documentary verification",
+    "financial-legal reconstruction",
+    "corporate debt",
+    "solvency analysis",
+    "bond covenants",
+    "knowledge graph",
     "SHA-256",
-    "финансово-правовая реконструкция"
+    "provenance",
+    "verifiable registry"
   ]
 }
