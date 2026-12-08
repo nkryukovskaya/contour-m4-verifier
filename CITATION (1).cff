@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: >-
+  Cite the archived release or exact commit corresponding to the code used.
+  Cite the working paper separately. Для цитирования репозитория используйте
+  соответствующий архивный релиз или точный коммит; препринт цитируйте отдельно.
+title: 'Контур М4: верификатор документальной сверки'
+type: software
+authors:
+  - family-names: Kryukovskaya
+    given-names: Nadezhda
+    orcid: https://orcid.org/0009-0006-8633-2648
+repository-code: https://github.com/nkryukovskaya/contour-m4-verifier
+url: https://kryukovskaya.ru/m4/verifier/
+license-url: https://github.com/nkryukovskaya/contour-m4-verifier/blob/main/LICENSE
+abstract: >-
+  Верификатор целостности и структуры документальной сверки Контура М4.
+  Проверяет хэши и структуру, но не удостоверяет истинность фактов или внешнюю дату.
+  Contour M4 Verifier checks documentary integrity and structure, not factual truth
+  or external timestamps.
+doi: '10.5281/zenodo.24894477'
+identifiers:
+  - type: doi
+    value: '10.5281/zenodo.24894477'
+    description: Concept DOI for the software collection (all versions).
+keywords:
+  - Contour M4
+  - Контур М4
+  - documentary verification
+  - SHA-256
+  - financial-legal reconstruction
+references:
+  - type: report
+    title: 'M4-WP-2026-01: Contour M4'
+    authors:
+      - family-names: Kryukovskaya
+        given-names: Nadezhda
+        orcid: https://orcid.org/0009-0006-8633-2648
+    doi: '10.5281/zenodo.24765383'
+  - type: report
+    title: 'M4-WP-2026-01: препринт SSRN'
+    authors:
+      - family-names: Kryukovskaya
+        given-names: Nadezhda
+        orcid: https://orcid.org/0009-0006-8633-2648
+    url: https://ssrn.com/abstract=7789780
+  - type: software
+    title: 'Контур М4: верификатор документальной сверки — архивная версия'
+    authors:
+      - family-names: Kryukovskaya
+        given-names: Nadezhda
+        orcid: https://orcid.org/0009-0006-8633-2648
+    doi: '10.5281/zenodo.24894478'
