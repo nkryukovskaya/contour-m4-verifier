@@ -1,0 +1,1016 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://kryukovskaya.ru/#person",
+      "@type": "Person",
+      "name": "Надежда Крюковская",
+      "alternateName": "Nadezhda Kryukovskaya",
+      "url": "https://kryukovskaya.ru/",
+      "sameAs": [
+        "https://orcid.org/0009-0006-8633-2648",
+        "https://openalex.org/A5166746591",
+        "https://github.com/nkryukovskaya"
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "0009-0006-8633-2648"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex Author ID",
+          "value": "A5166746591",
+          "url": "https://openalex.org/A5166746591"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "RePEc Short-ID",
+          "value": "pkr462"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "GitHub",
+          "value": "nkryukovskaya",
+          "url": "https://github.com/nkryukovskaya"
+        }
+      ],
+      "email": "info@kryukovskaya.ru",
+      "knowsAbout": [
+        "Финансово-правовая реконструкция",
+        "РСБУ",
+        "Корпоративный долг",
+        "Банковский комплаенс"
+      ]
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#website",
+      "@type": "WebSite",
+      "url": "https://kryukovskaya.ru/",
+      "name": "Контур М4",
+      "publisher": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "inLanguage": [
+        "ru",
+        "en"
+      ]
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#methodology",
+      "@type": "CreativeWork",
+      "name": "Контур М4 v1.0",
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "dateCreated": "2026-06-21",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "РЦИС.РФ",
+          "value": "0030-415-521"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "АО «НРИС»",
+          "value": "858-756-891"
+        }
+      ],
+      "description": "Публичная исследовательская архитектура; закрытое ядро, знак NK и оформление портала исключены из открытой лицензии. Номера депонирования приведены по сведениям автора.",
+      "hasPart": {
+        "@id": "https://kryukovskaya.ru/#termset"
+      },
+      "sameAs": [
+        "https://kryukovskaya.ru/#contour-m4"
+      ]
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#article",
+      "@type": "ScholarlyArticle",
+      "name": "M4-WP-2026-01 · Contour M4: PJSC Samolet Group Ahead of the 2027 Corporate Debt Rules: Cross-Statutory Solvency Synchronization, Reverse Capital Recursion, Share Repurchase Caps, and Bondholder Representation",
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.24765383",
+          "url": "https://doi.org/10.5281/zenodo.24765383"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "SSRN Abstract ID",
+          "value": "7789780",
+          "url": "https://ssrn.com/abstract=7789780"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Research ID",
+          "value": "M4-WP-2026-01"
+        }
+      ],
+      "url": "https://kryukovskaya.ru/#m4-wp-2026-01",
+      "about": [
+        {
+          "@id": "https://kryukovskaya.ru/#methodology"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/#issuer-smlt"
+        }
+      ],
+      "inLanguage": [
+        "ru",
+        "en"
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "description": "Препринт M4-WP-2026-01. CC BY 4.0 на текст и расчетные таблицы отмеченного выпуска.",
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24765383"
+      ],
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://kryukovskaya.ru/m4/M4-WP-2026-01.pdf",
+        "encodingFormat": "application/pdf"
+      },
+      "subjectOf": {
+        "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#article"
+      }
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#issuer-smlt",
+      "@type": "Organization",
+      "name": "ПАО ГК «Самолет»",
+      "taxID": "9731004688"
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#dataset",
+      "@type": "Dataset",
+      "name": "Исходный протокол документальной сверки M4-WP-2026-01",
+      "creator": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isBasedOn": {
+        "@id": "https://kryukovskaya.ru/#article"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "SHA-256",
+        "value": "c02baeb24c141d08f9fb0aa104bd229bab724d8046ccf701f9e8100023246fb9"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://kryukovskaya.ru/m4/trigger-registry.json",
+        "encodingFormat": "application/json"
+      },
+      "description": "Исходный реестр; контрольная сумма не удостоверяет истинность или дату публикации. Права определяются условиями конкретного источника."
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#verifier",
+      "@type": "SoftwareSourceCode",
+      "name": "Контур М4: верификатор документальной сверки",
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "codeRepository": "https://github.com/nkryukovskaya/contour-m4-verifier",
+      "url": "https://github.com/nkryukovskaya/contour-m4-verifier",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Concept DOI",
+        "value": "10.5281/zenodo.24894477",
+        "url": "https://doi.org/10.5281/zenodo.24894477"
+      },
+      "license": "https://github.com/nkryukovskaya/contour-m4-verifier/blob/main/LICENSE",
+      "programmingLanguage": "Python 3",
+      "citation": {
+        "@id": "https://kryukovskaya.ru/#article"
+      },
+      "hasPart": {
+        "@id": "https://kryukovskaya.ru/#software-revision"
+      },
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24894477"
+      ],
+      "workExample": {
+        "@id": "https://kryukovskaya.ru/#verifier-24894478"
+      }
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#software-revision",
+      "@type": "SoftwareSourceCode",
+      "name": "Архивная ревизия верификатора",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "SWHID",
+        "value": "swh:1:rev:b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9"
+      },
+      "url": "https://archive.softwareheritage.org/swh:1:rev:b1dbcdc0fe7fb9e8ad5c647278cc25335aba63c9/",
+      "isPartOf": {
+        "@id": "https://kryukovskaya.ru/#verifier"
+      },
+      "description": "Идентификатор точной ревизии указан в публичном README; не идентификатор автора или сайта."
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#hf-dataset",
+      "@type": "Dataset",
+      "name": "Контур М4: структурированные паспорта",
+      "url": "https://huggingface.co/datasets/nkryukovskaya/contour-m4",
+      "creator": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isBasedOn": {
+        "@id": "https://kryukovskaya.ru/#article"
+      },
+      "description": "Авторская ссылка на датасет Hugging Face. Условия использования определяются лицензией конкретного объекта; лицензия не наследуется от других сущностей.",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Hugging Face Dataset",
+          "value": "nkryukovskaya/contour-m4",
+          "url": "https://huggingface.co/datasets/nkryukovskaya/contour-m4"
+        }
+      ]
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#professional-service",
+      "@type": "ProfessionalService",
+      "name": "Контур М4 · частная финансово-правовая практика",
+      "url": "https://kryukovskaya.ru/",
+      "email": "info@kryukovskaya.ru",
+      "founder": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Россия"
+      },
+      "description": "Дистанционная аналитическая практика. Условия и стоимость определяются отдельным договором.",
+      "hasOfferCatalog": {
+        "@id": "https://kryukovskaya.ru/#offer-catalog"
+      },
+      "subjectOf": {
+        "@id": "https://kryukovskaya.ru/#red-passport-catalog"
+      }
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#offer-catalog",
+      "@type": "OfferCatalog",
+      "name": "Каталог аналитических услуг",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://kryukovskaya.ru/#service-specialist"
+          },
+          "description": "Индивидуальные условия согласуются отдельно."
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://kryukovskaya.ru/#service-covenants"
+          },
+          "description": "Индивидуальные условия согласуются отдельно."
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://kryukovskaya.ru/#service-banking"
+          },
+          "description": "Индивидуальные условия согласуются отдельно."
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://kryukovskaya.ru/#service-licensing"
+          },
+          "description": "Индивидуальные условия согласуются отдельно."
+        }
+      ]
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#service-specialist",
+      "@type": "Service",
+      "name": "Внесудебные аналитические заключения для арбитражных споров",
+      "description": "Подготовка документированной финансово-правовой реконструкции; не судебная экспертиза.",
+      "provider": {
+        "@id": "https://kryukovskaya.ru/#professional-service"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Россия"
+      },
+      "url": "https://kryukovskaya.ru/m4/passports/003/"
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#service-covenants",
+      "@type": "Service",
+      "name": "Финансово-правовая проверка оферт и ковенантов РСБУ",
+      "description": "Анализ условий договора, показателей отдельного общества и обеспечений; не аудиторская услуга.",
+      "provider": {
+        "@id": "https://kryukovskaya.ru/#professional-service"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Россия"
+      },
+      "url": "https://kryukovskaya.ru/m4/passports/covenants/"
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#service-banking",
+      "@type": "Service",
+      "name": "Реконструкция расчетного периметра при ограничениях ДБО по 161-ФЗ и ЗСК",
+      "description": "Разграничение режимов ограничения, движения средств и доказательств.",
+      "provider": {
+        "@id": "https://kryukovskaya.ru/#professional-service"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Россия"
+      },
+      "url": "https://kryukovskaya.ru/m4/passports/001/"
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#service-licensing",
+      "@type": "Service",
+      "name": "B2B-лицензирование согласованных реестров триггеров",
+      "description": "Доступ и права использования конкретных материалов по отдельному договору; закрытое ядро исключено.",
+      "provider": {
+        "@id": "https://kryukovskaya.ru/#professional-service"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Россия"
+      },
+      "url": "https://kryukovskaya.ru/m4/method/"
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#calculator",
+      "@type": "SoftwareApplication",
+      "name": "Контур М4 · локальная расчетная машина",
+      "url": "https://kryukovskaya.ru/m4/calculator/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Современный браузер",
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "softwareVersion": "1.1.0",
+      "description": "Три локальные расчетные модели; результаты не являются индивидуальной инвестиционной рекомендацией."
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#red-passport-catalog",
+      "@type": "ItemList",
+      "name": "Красные паспорта М4",
+      "url": "https://kryukovskaya.ru/m4/passports/",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://kryukovskaya.ru/#red-passport-001-product"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://kryukovskaya.ru/#red-passport-002-product"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://kryukovskaya.ru/#red-passport-003-product"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://kryukovskaya.ru/#red-passport-001-product",
+      "name": "Красный паспорт № 001 — Банковский периметр",
+      "description": "Действующий аналитический паспорт Контур М4. Сколько денег действительно доступно, какой платежный дефицит возникает и какой объем средств нужен, чтобы его устранить. Предмет диагностики: Разделение остатка и доступных денег; Сценарии задержки и восстановления платежей; Обратный расчет необходимого буфера; Карта применимых ограничений и договорных последствий; Проверяемый протокол исходных фактов и допущений. Индивидуальная документальная проверка по согласованному мандату; не публичная оферта.",
+      "url": "https://kryukovskaya.ru/m4/passports/001/"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://kryukovskaya.ru/#red-passport-002-product",
+      "name": "Красный паспорт № 002 — Цифровые связи",
+      "description": "Действующий аналитический паспорт Контур М4. Какая сумма остается к сверке, какие сведения подтверждают связь и какие объяснения пока не исключены. Предмет диагностики: Карта признаков связи и альтернативных объяснений; Раздельная сверка начислений, удержаний и выплат; Расчет остатка при изменении подтвержденных корректировок; Разграничение факта, гипотезы и правового основания; Протокол расхождений с источниками. Индивидуальная документальная проверка по согласованному мандату; не публичная оферта.",
+      "url": "https://kryukovskaya.ru/m4/passports/002/"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://kryukovskaya.ru/#red-passport-003-product",
+      "name": "Красный паспорт № 003 — Долг и капитал",
+      "description": "Действующий аналитический паспорт Контур М4. При каких допущениях капитал исчерпывается, сколько денег необходимо и что изменится при другом сценарии. Предмет диагностики: Раздельная оценка капитала и свободной ликвидности; Стресс-сценарии по поручительствам и оценочным обязательствам; Условный предел выкупа и отдельная проверка денег; Обратный расчет порога и необходимого буфера; Сравнение сценариев долга и сроков с нормативными условиями. Индивидуальная документальная проверка по согласованному мандату; не публичная оферта.",
+      "url": "https://kryukovskaya.ru/m4/passports/003/"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://kryukovskaya.ru/#verifier-24894478",
+      "name": "Contour M4 Verifier — archived release",
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Version DOI",
+        "value": "10.5281/zenodo.24894478",
+        "url": "https://doi.org/10.5281/zenodo.24894478"
+      },
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24894478"
+      ],
+      "exampleOfWork": {
+        "@id": "https://kryukovskaya.ru/#verifier"
+      }
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://kryukovskaya.ru/#termset",
+      "name": "Контур М4 — публичный терминологический реестр",
+      "url": "https://kryukovskaya.ru/m4/terms/",
+      "creator": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isPartOf": {
+        "@id": "https://kryukovskaya.ru/#methodology"
+      },
+      "hasDefinedTerm": [
+        {
+          "@id": "https://kryukovskaya.ru/m4/terms/115-fz/#term"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/m4/terms/161-fz/#term"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/m4/terms/zsk/#term"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/m4/terms/marketplace-links/#term"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/m4/terms/account-009/#term"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/m4/terms/sanation/#term"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/m4/terms/covenants/#term"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://kryukovskaya.ru/m4/terms/115-fz/#term",
+      "url": "https://kryukovskaya.ru/m4/terms/115-fz/",
+      "name": "115-ФЗ: отказ в операции и ограничение банковского обслуживания",
+      "termCode": "VIII-115",
+      "description": "Контур М4 сопоставляет правовое основание ограничения, уведомление банка, экономический смысл операций и документально доступную ликвидность. Запрос документов, отказ в операции и иные ограничения не являются одним и тем же событием. P — платежи к сроку, A — доступные денежные средства, I — подтвержденные поступления к сроку. Разрыв не устанавливает незаконность действий банка.",
+      "inDefinedTermSet": {
+        "@id": "https://kryukovskaya.ru/#termset"
+      },
+      "alternateName": [
+        "Банковский комплаенс, ЗСК и посреднические цифровые платформы",
+        "115-ФЗ",
+        "отказ банка в операции",
+        "банковский комплаенс"
+      ],
+      "subjectOf": {
+        "@id": "https://kryukovskaya.ru/m4/terms/115-fz/#page"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://kryukovskaya.ru/m4/terms/115-fz/#page",
+      "url": "https://kryukovskaya.ru/m4/terms/115-fz/",
+      "name": "115-ФЗ: отказ в операции и ограничение банковского обслуживания",
+      "mainEntity": {
+        "@id": "https://kryukovskaya.ru/m4/terms/115-fz/#term"
+      },
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isPartOf": {
+        "@id": "https://kryukovskaya.ru/#website"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://kryukovskaya.ru/m4/terms/161-fz/#term",
+      "url": "https://kryukovskaya.ru/m4/terms/161-fz/",
+      "name": "161-ФЗ: антифрод, ограничения переводов и доступность денежных средств",
+      "termCode": "VIII-161",
+      "description": "Контур М4 разделяет основание антифрод-меры, фактическое состояние переводов, сведения об операции и влияние на платежный календарь. Антифрод по 161-ФЗ не тождественен мерам по 115-ФЗ. P — платежи к сроку, A — доступная касса, I — подтвержденные поступления. Причина ограничения и правомерность устанавливаются по документам.",
+      "inDefinedTermSet": {
+        "@id": "https://kryukovskaya.ru/#termset"
+      },
+      "alternateName": [
+        "Банковский комплаенс, ЗСК и посреднические цифровые платформы",
+        "161-ФЗ",
+        "антифрод",
+        "ограничение перевода"
+      ],
+      "subjectOf": {
+        "@id": "https://kryukovskaya.ru/m4/terms/161-fz/#page"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://kryukovskaya.ru/m4/terms/161-fz/#page",
+      "url": "https://kryukovskaya.ru/m4/terms/161-fz/",
+      "name": "161-ФЗ: антифрод, ограничения переводов и доступность денежных средств",
+      "mainEntity": {
+        "@id": "https://kryukovskaya.ru/m4/terms/161-fz/#term"
+      },
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isPartOf": {
+        "@id": "https://kryukovskaya.ru/#website"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://kryukovskaya.ru/m4/terms/zsk/#term",
+      "url": "https://kryukovskaya.ru/m4/terms/zsk/",
+      "name": "Красный уровень ЗСК Банка России: риск и платежная исполнимость",
+      "termCode": "VIII-ZSK",
+      "description": "Контур М4 отделяет оценку риска платформой ЗСК, оценку банка, конкретную примененную меру и последствия для доступности денег. Красный уровень ЗСК сам по себе не является расчетом финансового убытка. P — платежи к сроку, A — доступная касса, I — подтвержденные поступления. Применимость ограничения и исключения подлежат отдельной проверке.",
+      "inDefinedTermSet": {
+        "@id": "https://kryukovskaya.ru/#termset"
+      },
+      "alternateName": [
+        "Банковский комплаенс, ЗСК и посреднические цифровые платформы",
+        "ЗСК ЦБ",
+        "красный уровень риска",
+        "платформа Знай своего клиента",
+        "115-ФЗ"
+      ],
+      "subjectOf": {
+        "@id": "https://kryukovskaya.ru/m4/terms/zsk/#page"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://kryukovskaya.ru/m4/terms/zsk/#page",
+      "url": "https://kryukovskaya.ru/m4/terms/zsk/",
+      "name": "Красный уровень ЗСК Банка России: риск и платежная исполнимость",
+      "mainEntity": {
+        "@id": "https://kryukovskaya.ru/m4/terms/zsk/#term"
+      },
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isPartOf": {
+        "@id": "https://kryukovskaya.ru/#website"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://kryukovskaya.ru/m4/terms/marketplace-links/#term",
+      "url": "https://kryukovskaya.ru/m4/terms/marketplace-links/",
+      "name": "Связанные аккаунты маркетплейсов: цифровые признаки и сверка взаиморасчетов",
+      "termCode": "VIII-PLATFORM",
+      "description": "Контур М4 сопоставляет технические, хозяйственные и финансовые признаки связи аккаунтов, альтернативные объяснения и расчеты с площадкой. Совпадение устройства или адреса не доказывает общий контроль. R — остаток к сверке в одной валюте за один период; не установленная задолженность. Комиссии, возвраты и прочие корректировки проверяются отдельно. Универсального законного порога связности нет.",
+      "inDefinedTermSet": {
+        "@id": "https://kryukovskaya.ru/#termset"
+      },
+      "alternateName": [
+        "Банковский комплаенс, ЗСК и посреднические цифровые платформы",
+        "связанные аккаунты маркетплейсов",
+        "блокировка кабинета продавца",
+        "удержание выплат"
+      ],
+      "subjectOf": {
+        "@id": "https://kryukovskaya.ru/m4/terms/marketplace-links/#page"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://kryukovskaya.ru/m4/terms/marketplace-links/#page",
+      "url": "https://kryukovskaya.ru/m4/terms/marketplace-links/",
+      "name": "Связанные аккаунты маркетплейсов: цифровые признаки и сверка взаиморасчетов",
+      "mainEntity": {
+        "@id": "https://kryukovskaya.ru/m4/terms/marketplace-links/#term"
+      },
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isPartOf": {
+        "@id": "https://kryukovskaya.ru/#website"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://kryukovskaya.ru/m4/terms/account-009/#term",
+      "url": "https://kryukovskaya.ru/m4/terms/account-009/",
+      "name": "Обратная рекурсия платежеспособности: счёт 009 РСБУ и чувствительность СЧА к поручительствам",
+      "termCode": "M4-RSR",
+      "description": "Контур М4 оценивает условное уменьшение капитала при признании чистого расхода, связанного с забалансовыми обеспечениями. При исходном N = 11 325 937 тыс. руб. и G = 1 461 719 522 тыс. руб. порог N/G × 100 составляет приблизительно 0,7748%. Исторический авторский сценарий на базе 30.09.2026. G > 0, N ≥ 0. Не вероятность дефолта, не установленный расход и не СЧА на дату решения. Компенсирующие изменения исключены.",
+      "inDefinedTermSet": {
+        "@id": "https://kryukovskaya.ru/#termset"
+      },
+      "alternateName": [
+        "Поручительства, оценочные обязательства, ОНА и права облигационеров",
+        "счёт 009 РСБУ",
+        "забалансовые поручительства",
+        "чистые активы",
+        "ПБУ 8/2010"
+      ],
+      "subjectOf": {
+        "@id": "https://kryukovskaya.ru/m4/terms/account-009/#page"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://kryukovskaya.ru/m4/terms/account-009/#page",
+      "url": "https://kryukovskaya.ru/m4/terms/account-009/",
+      "name": "Обратная рекурсия платежеспособности: счёт 009 РСБУ и чувствительность СЧА к поручительствам",
+      "mainEntity": {
+        "@id": "https://kryukovskaya.ru/m4/terms/account-009/#term"
+      },
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isPartOf": {
+        "@id": "https://kryukovskaya.ru/#website"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://kryukovskaya.ru/m4/terms/sanation/#term",
+      "url": "https://kryukovskaya.ru/m4/terms/sanation/",
+      "name": "Кассовая исполнимость санации: ст. 31.1 Закона о банкротстве",
+      "termCode": "I-SANATION",
+      "description": "Контур М4 разделяет юридическую допустимость соглашения и фактическую доступность ресурсов для платежей. Право выбора кредитора (п. 7 ст. 31.1 127-ФЗ) требует отдельной проверки редакции нормы и условий соглашения; арифметика не устанавливает наличие права. P — платежи к установленному сроку, A — доступные деньги, I — подтвержденные поступления к сроку. Порог не подтверждает действие будущей нормы или судебное утверждение. Статус вступления в силу проверяется на дату события.",
+      "inDefinedTermSet": {
+        "@id": "https://kryukovskaya.ru/#termset"
+      },
+      "alternateName": [
+        "Добанкротная санация, корпоративный выкуп и ответственность контролирующих лиц",
+        "ст. 31.1 ЗоБ",
+        "п. 7 ст. 31.1",
+        "кассовая исполнимость плана санации",
+        "127-ФЗ"
+      ],
+      "subjectOf": {
+        "@id": "https://kryukovskaya.ru/m4/terms/sanation/#page"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://kryukovskaya.ru/m4/terms/sanation/#page",
+      "url": "https://kryukovskaya.ru/m4/terms/sanation/",
+      "name": "Кассовая исполнимость санации: ст. 31.1 Закона о банкротстве",
+      "mainEntity": {
+        "@id": "https://kryukovskaya.ru/m4/terms/sanation/#term"
+      },
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isPartOf": {
+        "@id": "https://kryukovskaya.ru/#website"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://kryukovskaya.ru/m4/terms/covenants/#term",
+      "url": "https://kryukovskaya.ru/m4/terms/covenants/",
+      "name": "Кредитные ковенанты: договорный показатель и граница нарушения",
+      "termCode": "IV-COV",
+      "description": "Контур М4 сопоставляет расчетное отношение долга к договорному показателю до и после изменения определения показателя. Изменение учетного стандарта само по себе не устанавливает нарушения ковенанта. metric > 0. Формула только для ковенанта с верхним пределом; договор, waiver, дата и исходные данные требуют проверки.",
+      "inDefinedTermSet": {
+        "@id": "https://kryukovskaya.ru/#termset"
+      },
+      "alternateName": [
+        "Банковские резервы, капитал, залоги и кредитные ковенанты",
+        "нарушение ковенантов",
+        "кредитные ковенанты",
+        "структура корпоративного долга"
+      ],
+      "subjectOf": {
+        "@id": "https://kryukovskaya.ru/m4/terms/covenants/#page"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://kryukovskaya.ru/m4/terms/covenants/#page",
+      "url": "https://kryukovskaya.ru/m4/terms/covenants/",
+      "name": "Кредитные ковенанты: договорный показатель и граница нарушения",
+      "mainEntity": {
+        "@id": "https://kryukovskaya.ru/m4/terms/covenants/#term"
+      },
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "isPartOf": {
+        "@id": "https://kryukovskaya.ru/#website"
+      }
+    },
+    {
+      "@id": "https://kryukovskaya.ru/#webpage",
+      "@type": "WebPage",
+      "url": "https://kryukovskaya.ru/",
+      "inLanguage": "ru",
+      "name": "Контур М4 — финансово-правовая реконструкция",
+      "isPartOf": {
+        "@id": "https://kryukovskaya.ru/#website"
+      },
+      "about": {
+        "@id": "https://kryukovskaya.ru/#methodology"
+      },
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      }
+    },
+    {
+      "@id": "https://kryukovskaya.ru/en/#webpage",
+      "@type": "WebPage",
+      "url": "https://kryukovskaya.ru/en/",
+      "inLanguage": "en",
+      "name": "Contour M4 — Financial and legal reconstruction",
+      "isPartOf": {
+        "@id": "https://kryukovskaya.ru/#website"
+      },
+      "about": {
+        "@id": "https://kryukovskaya.ru/#methodology"
+      },
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#dataset",
+      "name": "Самолет: открытие окна ознакомления с материалами ВОСА и расчетный предел выкупа · расчетные данные",
+      "creator": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "description": "С 7 декабря 2026 года по сообщению ПАО ГК «Самолет» объявлено ознакомление управомоченных лиц с материалами заочного ВОСА, прием бюллетеней заканчивается 29 декабря. Пункт 3 статьи 52 ФЗ-208 предусматривает двадцатидневную доступность материалов. По исследованию M4-WP-2026-01 исторический капитал составляет 11,325937 млрд руб., строка 1250 — 72,405 млн руб., обеспечения — 1,461719522 трлн руб. При условном равенстве капитала СЧА расчетный предел выкупа равен 1,1325937 млрд руб. Цена — 326,92 руб. L-001 и L-002 остаются предметом документальной проверки: нужны стороны, предмет и роль ПАО в сделках.",
+      "url": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "SHA-256",
+        "value": "866a7ca91aae12dd1ddc2726c82f7e2fd470c9020e480f9b12268b984a172f1b"
+      },
+      "temporalCoverage": "2026-12-07",
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/evidence.json",
+        "encodingFormat": "application/json"
+      },
+      "isBasedOn": [
+        {
+          "@type": "CreativeWork",
+          "name": "Сообщение эмитента № 3830252",
+          "url": "https://samolet.e-disclosure.ru/portal/event.aspx?EventId=bluU5gmD-AEime8N5GMHZvg-B-B",
+          "description": "пп. 2.5, 2.7–2.8, 2.12–2.14"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Раздел бухгалтерской отчетности эмитента",
+          "url": "https://samolet.e-disclosure.ru/portal/files.aspx?id=36419&type=3",
+          "description": "позиция 1: отчетность за девять месяцев 2026 года, размещена 31.10.2026"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Меморандум M4-WP-2026-01, версия 1.0",
+          "url": "https://kryukovskaya.ru/#m4-wp-2026-01",
+          "description": "Срез РСБУ 30.09.2026; капитал, строка 1250, обеспечения"
+        }
+      ],
+      "about": {
+        "@id": "https://kryukovskaya.ru/#issuer-smlt"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#article",
+      "headline": "Самолет: открытие окна ознакомления с материалами ВОСА и расчетный предел выкупа",
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "url": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/",
+      "dateModified": "2026-12-07",
+      "mainEntity": {
+        "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#dataset"
+      },
+      "about": {
+        "@id": "https://kryukovskaya.ru/#issuer-smlt"
+      },
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Сообщение эмитента № 3830252",
+          "url": "https://samolet.e-disclosure.ru/portal/event.aspx?EventId=bluU5gmD-AEime8N5GMHZvg-B-B",
+          "description": "пп. 2.5, 2.7–2.8, 2.12–2.14"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Раздел бухгалтерской отчетности эмитента",
+          "url": "https://samolet.e-disclosure.ru/portal/files.aspx?id=36419&type=3",
+          "description": "позиция 1: отчетность за девять месяцев 2026 года, размещена 31.10.2026"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Меморандум M4-WP-2026-01, версия 1.0",
+          "url": "https://kryukovskaya.ru/#m4-wp-2026-01",
+          "description": "Срез РСБУ 30.09.2026; капитал, строка 1250, обеспечения"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#law-1"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#law-2"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#law-3"
+        },
+        {
+          "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#law-4"
+        }
+      ],
+      "isBasedOn": {
+        "@id": "https://kryukovskaya.ru/#article"
+      }
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#law-1",
+      "name": "п. 3 ст. 52 ФЗ № 208-ФЗ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_8743/1ba83564780453815a65784fd52cf70b467d29e5/",
+      "legislationJurisdiction": "RU",
+      "temporalCoverage": "2026-09-01/..",
+      "description": "Статус редакции: in_force"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#law-2",
+      "name": "п. 1 ст. 75 ФЗ № 208-ФЗ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_8743/090869d6592ba6baba0520a47449033eba3d5f4d/",
+      "legislationJurisdiction": "RU",
+      "temporalCoverage": "2026-09-01/..",
+      "description": "Статус редакции: in_force"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#law-3",
+      "name": "п. 5 ст. 76 ФЗ № 208-ФЗ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_8743/be6f50663ce49b77221ca7e2928d8dd8d6fc0e53/",
+      "legislationJurisdiction": "RU",
+      "temporalCoverage": "2026-09-01/..",
+      "description": "Статус редакции: in_force"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#law-4",
+      "name": "Приказ Минфина № 84н, порядок определения стоимости чистых активов (ред. 31.03.2025)",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_169895/2f589a5c456c46bd3b46f8a965be030db9b35c01/",
+      "legislationJurisdiction": "RU",
+      "temporalCoverage": "2025-06-10/..",
+      "description": "Статус редакции: in_force"
+    },
+    {
+      "@type": "Observation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#obs-capRUB",
+      "name": "capRUB",
+      "observationDate": "2026-09-30",
+      "observationAbout": {
+        "@id": "https://kryukovskaya.ru/#issuer-smlt"
+      },
+      "value": "1132593700.00",
+      "description": "Расчетный результат при указанных исходных параметрах, не установленный факт"
+    },
+    {
+      "@type": "Observation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#obs-maxWholeShares",
+      "name": "maxWholeShares",
+      "observationDate": "2026-09-30",
+      "observationAbout": {
+        "@id": "https://kryukovskaya.ru/#issuer-smlt"
+      },
+      "value": "3464436",
+      "description": "Расчетный результат при указанных исходных параметрах, не установленный факт"
+    },
+    {
+      "@type": "Observation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#obs-cashGapToCapRUB",
+      "name": "cashGapToCapRUB",
+      "observationDate": "2026-09-30",
+      "observationAbout": {
+        "@id": "https://kryukovskaya.ru/#issuer-smlt"
+      },
+      "value": "1060188700.00",
+      "description": "Расчетный результат при указанных исходных параметрах, не установленный факт"
+    },
+    {
+      "@type": "Observation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#obs-cashCoverageOfCapPercent",
+      "name": "cashCoverageOfCapPercent",
+      "observationDate": "2026-09-30",
+      "observationAbout": {
+        "@id": "https://kryukovskaya.ru/#issuer-smlt"
+      },
+      "value": "6.392849",
+      "description": "Расчетный результат при указанных исходных параметрах, не установленный факт"
+    },
+    {
+      "@type": "Observation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#input-1300",
+      "name": "1300",
+      "observationDate": "2026-09-30",
+      "observationAbout": {
+        "@id": "https://kryukovskaya.ru/#issuer-smlt"
+      },
+      "measuredProperty": {
+        "@type": "PropertyValue",
+        "propertyID": "1300",
+        "value": "11325937000",
+        "unitText": "RUB"
+      },
+      "isBasedOn": {
+        "@id": "https://kryukovskaya.ru/#article"
+      },
+      "description": "Квалификация: reference"
+    },
+    {
+      "@type": "Observation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#input-1250",
+      "name": "1250",
+      "observationDate": "2026-09-30",
+      "observationAbout": {
+        "@id": "https://kryukovskaya.ru/#issuer-smlt"
+      },
+      "measuredProperty": {
+        "@type": "PropertyValue",
+        "propertyID": "1250",
+        "value": "72405000",
+        "unitText": "RUB"
+      },
+      "isBasedOn": {
+        "@id": "https://kryukovskaya.ru/#article"
+      },
+      "description": "Квалификация: reference"
+    },
+    {
+      "@type": "Observation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#input-off_balance",
+      "name": "off_balance",
+      "observationDate": "2026-09-30",
+      "observationAbout": {
+        "@id": "https://kryukovskaya.ru/#issuer-smlt"
+      },
+      "measuredProperty": {
+        "@type": "PropertyValue",
+        "propertyID": "off_balance",
+        "value": "1461719522000",
+        "unitText": "RUB"
+      },
+      "isBasedOn": {
+        "@id": "https://kryukovskaya.ru/#article"
+      },
+      "description": "Квалификация: reference"
+    },
+    {
+      "@type": "Observation",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#input-share_price",
+      "name": "share_price",
+      "observationDate": "2026-11-27",
+      "observationAbout": {
+        "@id": "https://kryukovskaya.ru/#issuer-smlt"
+      },
+      "measuredProperty": {
+        "@type": "PropertyValue",
+        "propertyID": "share_price",
+        "value": "326.92",
+        "unitText": "RUB"
+      },
+      "isBasedOn": {
+        "@id": "https://samolet.e-disclosure.ru/portal/event.aspx?EventId=bluU5gmD-AEime8N5GMHZvg-B-B"
+      },
+      "description": "Квалификация: reported"
+    },
+    {
+      "@type": "ClaimReview",
+      "@id": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/#review",
+      "url": "https://kryukovskaya.ru/m4/claims/smlt-2026-12-07-egm/",
+      "author": {
+        "@id": "https://kryukovskaya.ru/#person"
+      },
+      "datePublished": "2026-12-07",
+      "claimReviewed": "В сообщении № 3830252 объявлено начало ознакомления с материалами ВОСА 07.12.2026.",
+      "itemReviewed": {
+        "@type": "CreativeWork",
+        "url": "https://samolet.e-disclosure.ru/portal/event.aspx?EventId=bluU5gmD-AEime8N5GMHZvg-B-B"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "alternateName": "Соответствует содержанию источника"
+      },
+      "reviewBody": "Проверено содержание сообщения эмитента, а не факт предоставления полного комплекта материалов или исход L-001/L-002."
+    }
+  ]
+}
